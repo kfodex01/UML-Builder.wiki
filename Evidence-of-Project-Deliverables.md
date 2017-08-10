@@ -25,3 +25,27 @@ The Value Storage deliverable only involves code which is shown in the figure be
 * create a unique identifier for each node (this item was not implemented)
 
 ![Value Storage](https://github.com/kfodex01/UML-Builder/blob/master/Value%20Storage.jpg)
+
+# Value Editing Deliverable
+
+The checklist for the Value Editing deliverable was as follows:
+
+* take user input to change a node’s text
+* swap out the node’s text with the inputted text
+
+As shown in the figure below, this operation is a simple use of getter and setter methods. The user is prompted for a new value, and the program stores it.
+
+![Value Editing](https://github.com/kfodex01/UML-Builder/blob/master/Value%20Editing.jpg)
+
+# UML Path Deliverable
+
+The checklist for the UML Path deliverable was as follows:
+
+* add a reference to a node for the next node in the chain
+* allow the user to navigate to the next node
+
+![UML Path](https://github.com/kfodex01/UML-Builder/blob/master/UML%20Path.jpg)
+
+In the example above, the original node does not have a next node. The user is prompted if they would like to create one. In the example below, the current node has a next node. In the second case, the program simply navigates to the next node.
+
+![UML Path 2](https://github.com/kfodex01/UML-Builder/blob/master/UML%20Path%202.jpg)
