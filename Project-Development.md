@@ -13,6 +13,7 @@ The Edit Mode deliverable marked the completion of the bare bones menu system fo
 A few changes were made to the original plan upon implementation. First, since the original plan only allows the user to navigate downstream, another menu option was added to allow the user to change the current node to the starting node. This allows the user to move back to the start without exiting the edit mode.
 
 The second change that was implemented was changing the “delete node” option to “delete next node.” It was decided that allowing the user to delete the node they were currently in was problematic. Besides, the user needed to have the ability to unlink nodes from each other in case an error was made. This solution kills two birds with one stone.
+
 The third and final change implemented was to add a “Make Node Linkable” menu option. This way, when the user chooses to link to an existing node, they are presented with a small list of nodes they have marked linkable. The original plan was to have a potentially much larger list of all nodes.
 
 Another change that was considered was adding a menu option to bookmark nodes. The idea was to give the user the ability to freely navigate to a node other than the starting node. This change was ultimately rejected as it was considered too robust for the task at hand. This change may be implemented in a future version of the capstone program.
@@ -20,6 +21,7 @@ Another change that was considered was adding a menu option to bookmark nodes. T
 The Value Storage deliverable involved the planning and development of the data object, which is used to store the values entered by the user. Each value is stored in its own data object. When the data object is created, a default value is stored in its text attribute.
 
 In the original plan, these data objects would contain unique identifiers to be used by later deliverables for linking existing nodes. The idea was that when a user wished to link to an existing node, they would be presented with a list of all nodes. During implementation, this idea was discarded. The reason for this is because it was thought that with large UML diagrams the complete list of all nodes would be overwhelming. The idea of making a node linkable was implemented instead. This way, the identifier used for each node is the node’s reference, which is already unique.
+
 The Value Editing deliverable added the additional functions to the edit mode of the program. These functions allowed the user to change the value stored in the data object. The edit mode only allows changes to be made to the active node.
 
 The UML Path deliverable added additional information to the data object. Each data object stores a reference to the next data object in the chain. Additional coding was added to the edit mode to allow the user to navigate to the next node. For this deliverable, the movement between nodes is strictly linear.
