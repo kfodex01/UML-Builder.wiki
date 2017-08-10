@@ -33,7 +33,7 @@ The checklist for the Value Editing deliverable was as follows:
 * take user input to change a node’s text
 * swap out the node’s text with the inputted text
 
-As shown in the figure below, this operation is a simple use of getter and setter methods. The user is prompted for a new value, and the program stores it.
+As shown in the figure below, this operation is a simple use of "getter and setter" methods. The user is prompted for a new value, and the program stores it.
 
 ![Value Editing](https://github.com/kfodex01/UML-Builder/blob/master/Value%20Editing.jpg)
 
@@ -46,7 +46,7 @@ The checklist for the UML Path deliverable was as follows:
 
 ![UML Path](https://github.com/kfodex01/UML-Builder/blob/master/UML%20Path.jpg)
 
-In the example above, the original node does not have a next node. The user is prompted if they would like to create one. In the example below, the current node has a next node. In the second case, the program simply navigates to the next node.
+In the example above, the original node does not have a next node. The user is prompted to create one if needed. In the example below, the current node has a next node. In the second case, the program simply navigates to the next node.
 
 ![UML Path 2](https://github.com/kfodex01/UML-Builder/blob/master/UML%20Path%202.jpg)
 
@@ -67,7 +67,7 @@ Now that Step One has multiple conditions, it is now possible to edit the condit
 
 ![Decision Tree 2](https://github.com/kfodex01/UML-Builder/blob/master/Decision%20Tree%202.jpg)
 
-Since there are now multiple next nodes, the program will now ask the user about which node they wish to navigate to when selecting “Go to Next Node.” This is shown in the figure below.
+Since there are now multiple next nodes, the program asks the user which node they wish to navigate to when selecting “Go to Next Node.” This is shown in the figure below.
 
 ![Decision Tree 3](https://github.com/kfodex01/UML-Builder/blob/master/Decision%20Tree%203.jpg)
 
@@ -117,7 +117,7 @@ The checklist for the Save/Load UML deliverable is as follows:
 * Allow the user to save UML information to a text file
 * Allow the user to load UML information from a text file
 
-When the user wishes to save, they simply go back to the main menu and choose the “Save UML to File” option this is shown in the figure below.
+When the user wishes to save, they simply go back to the main menu and choose the “Save UML to File” option. This is shown in the figure below.
 
 ![Save UML](https://github.com/kfodex01/UML-Builder/blob/master/Save%20UML.jpg)
 
